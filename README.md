@@ -2,6 +2,10 @@
   <img src="assets/header.svg" width="100%" alt="Shrikanta Paul: AI & LLMs (RAG, AI agents, Agent Skills, local LLMs) and Data Science & Visualization"/>
 </p>
 
+<p align="center">
+  <a href="https://spaul571.github.io/"><img src="https://img.shields.io/badge/Portfolio-spaul571.github.io-0B5394?style=flat&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+</p>
+
 ### 👋 About Me
 
 Hi, I'm Shrikanta, an AI Engineer and Machine Learning Practitioner passionate about building intelligent solutions and turning complex data into meaningful insights.
@@ -145,5 +149,5 @@ I'm always curious to learn, experiment, research, and build. Whether it's devel
 | [YOLOv11 Leaf Disease UI](https://github.com/spaul571/YOLOv11-Leaf-Disease-UI) | Plant disease detection using deep learning (YOLOv11) | Python · HTML |
 | [SmartFarmX](https://github.com/spaul571/SmartFarmX-Arduino-Code) | IoT smart farming — sensor data, alerts, automation | Flutter · Arduino · C++ · JS |
 | [BookBin](https://github.com/spaul571/BookBin) | Book management web app | CSS · HTML |
-| [Portfolio](https://github.com/spaul571/portfolio) | Personal portfolio site | HTML · CSS |
+| [Portfolio](https://spaul571.github.io/) | Personal website: CV, publications, projects and awards | Hugo · HTML · CSS |
 | [Beecrowd Solutions](https://github.com/spaul571/Beecrowd-URI-Online-Judge-Solutions-in-C) | Competitive programming solutions | C |
